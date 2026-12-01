@@ -5,6 +5,19 @@
 Executador experimental de títulos Xbox Series no Windows, usando Direct3D 12.
 O projeto é distribuído como código-fonte Rust e não inclui arquivos do jogo.
 
+## Teste rápido para a equipe
+
+Baixe o pacote pronto na [release v0.1.1](https://github.com/newmagnos25/MagnosMax/releases/tag/v0.1.1):
+
+[**Baixar MagnosMax-teste-equipe.zip**](https://github.com/newmagnos25/MagnosMax/releases/download/v0.1.1/MagnosMax-teste-equipe.zip)
+
+1. Extraia o ZIP. Ele criará a pasta `MagnosMax-teste-equipe`.
+2. Abra essa pasta e execute `Iniciar-MagnosMax.cmd`.
+3. Informe a pasta que contém `game_scarlett_master.exe` quando solicitado.
+4. O caminho será salvo e o perfil recomendado será iniciado automaticamente nas próximas vezes.
+
+O pacote não contém arquivos do jogo. Cada integrante deve usar uma cópia legítima instalada em sua própria máquina. O manual completo está em [`MagnosMax-teste-equipe/README-TESTE.md`](MagnosMax-teste-equipe/README-TESTE.md).
+
 ## Requisitos
 
 - Windows x64;
@@ -85,7 +98,7 @@ Git.
 O código é GPL-3.0-or-later. Consulte `MagnosMax-src\LICENSE` e os avisos de
 terceiros no código-fonte.
 
-## Publicar no GitHub
+## Publicar uma cópia própria no GitHub
 
 Crie um repositório vazio e, na pasta do projeto, execute:
 
