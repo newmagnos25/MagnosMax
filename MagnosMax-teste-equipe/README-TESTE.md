@@ -1,25 +1,27 @@
 # MagnosMax — pacote para testes da equipe
 
-Este pacote contém somente o launcher e os arquivos auxiliares. **Os arquivos do jogo não estão incluídos.** Cada integrante precisa ter uma cópia legítima do jogo em sua própria máquina.
+Este pacote contém o launcher e os arquivos auxiliares. **Os arquivos do jogo não estão incluídos.** Cada integrante precisa ter uma cópia legítima do jogo em sua própria máquina.
 
-## Como instalar
+## Início rápido
 
 1. Extraia a pasta `MagnosMax-teste-equipe` em um local simples, por exemplo `C:\MagnosMax`.
-2. Abra `teste\pasta-do-jogo.txt` e substitua a linha pelo caminho da pasta que contém `game_scarlett_master.exe`.
-3. Execute `teste\Jogar-Melhor.cmd`.
+2. Execute **`Iniciar-MagnosMax.cmd`** na raiz da pasta.
+3. Na primeira execução, informe a pasta que contém `game_scarlett_master.exe`.
+4. O caminho será salvo automaticamente e o perfil recomendado será iniciado.
 
-Não mova nem renomeie somente o `magnosmax.exe`; mantenha os arquivos dentro da pasta `teste`.
+Nas próximas execuções, basta abrir `Iniciar-MagnosMax.cmd`. Para trocar a instalação do jogo, edite `teste\pasta-do-jogo.txt` ou apague o arquivo e execute o iniciador novamente.
 
 ## Perfis
 
-- `Jogar-Melhor.cmd`: perfil recomendado para o teste.
-- `Jogar.cmd sd`: DLSS Quality sem geração de quadros.
-- `Jogar.cmd sdf`: DLSS Quality com geração de quadros.
-- `Jogar.cmd sdb`: DLSS Balanced.
-- `Jogar.cmd x`: perfil Series X, 1080p para 1440p.
-- `Jogar.cmd s`: sem DLSS, para AMD/Intel ou NVIDIA sem DLSS.
+- `Iniciar-MagnosMax.cmd`: configuração automática + perfil recomendado.
+- `teste\Jogar-Melhor.cmd`: perfil recomendado para o teste.
+- `teste\Jogar.cmd sd`: DLSS Quality sem geração de quadros.
+- `teste\Jogar.cmd sdf`: DLSS Quality com geração de quadros.
+- `teste\Jogar.cmd sdb`: DLSS Balanced.
+- `teste\Jogar.cmd x`: perfil Series X, 1080p para 1440p.
+- `teste\Jogar.cmd s`: sem DLSS, para AMD/Intel ou NVIDIA sem DLSS.
 
-Antes do primeiro teste, pode executar `teste\Preparar-Shaders.cmd` com o jogo fechado. Essa etapa pode demorar e é retomável.
+Antes do primeiro teste, opcionalmente execute `teste\Preparar-Shaders.cmd` com o jogo fechado. Essa etapa pode demorar e é retomável.
 
 ## Relatar resultados
 
