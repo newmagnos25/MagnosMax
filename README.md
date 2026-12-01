@@ -18,6 +18,8 @@ Baixe o pacote pronto na [release v0.1.1](https://github.com/newmagnos25/MagnosM
 
 O pacote não contém arquivos do jogo. Cada integrante deve usar uma cópia legítima instalada em sua própria máquina. O manual completo está em [`MagnosMax-teste-equipe/README-TESTE.md`](MagnosMax-teste-equipe/README-TESTE.md).
 
+Para medir desempenho de forma comparável, use `teste\Teste-A.cmd` e `teste\Teste-B.cmd` no mesmo local e direção da câmera. O roteiro para registrar FPS, GPU, driver e logs está em [`MagnosMax-teste-equipe/RELATORIO-FPS.md`](MagnosMax-teste-equipe/RELATORIO-FPS.md). O perfil `teste\Jogar-Melhor-8GB.cmd` é destinado a placas com 8 GB de VRAM.
+
 ## Requisitos
 
 - Windows x64;
