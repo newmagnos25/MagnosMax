@@ -1,3 +1,5 @@
+![MagnosMax Team](assets/magnos-max-team.png)
+
 # MagnosMax
 
 Executador experimental de títulos Xbox Series no Windows, usando Direct3D 12.
@@ -98,3 +100,4 @@ git push -u origin main
 
 O `.gitignore` impede o envio do executável, DLLs, caches, logs e arquivos do
 jogo. Revise `git status` antes do primeiro `push`.
+
