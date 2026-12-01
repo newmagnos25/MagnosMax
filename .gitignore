@@ -1,0 +1,20 @@
+# Build and runtime output
+MagnosMax-src/target/
+cache/
+compilar*.log
+teste/cache/
+teste/diag/
+
+# Local game path and proprietary game files
+*.rpf
+*.xvd
+*.xvc
+*.bin
+*.dll
+*.exe
+teste/pasta-do-jogo.txt
+
+# Local diagnostics
+registros/
+*.log
+*.json

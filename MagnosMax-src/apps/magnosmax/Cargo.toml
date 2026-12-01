@@ -1,0 +1,39 @@
+[package]
+name = "magnosmax"
+description = "Command-line front end: inspect, census, convert, run."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "magnosmax"
+path = "src/main.rs"
+
+[dependencies]
+magnosmax-core.workspace = true
+magnosmax-pe.workspace = true
+magnosmax-loader.workspace = true
+magnosmax-hle.workspace = true
+magnosmax-shader = { workspace = true, features = ["host"] }
+magnosmax-game.workspace = true
+magnosmax-formats.workspace = true
+anyhow.workspace = true
+blake3.workspace = true
+memchr.workspace = true
+clap.workspace = true
+walkdir.workspace = true
+
+[features]
+# Debug-level logs and the debugging switches (frame capture, stack dumps,
+# the host debug layer, scripted keys). Off in a plain release build.
+diagnostics = [
+    "magnosmax-core/diagnostics",
+    "magnosmax-hle/diagnostics",
+    "magnosmax-loader/diagnostics",
+    "magnosmax-shader/diagnostics",
+]
+
+[lints]
+workspace = true
