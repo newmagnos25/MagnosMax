@@ -23,6 +23,8 @@ Nas próximas execuções, basta abrir `Iniciar-MagnosMax.cmd`. Para trocar a in
 
 Antes do primeiro teste, opcionalmente execute `teste\Preparar-Shaders.cmd` com o jogo fechado. Essa etapa pode demorar e é retomável.
 
+Para os testes padronizados de FPS, consulte [RELATORIO-FPS.md](RELATORIO-FPS.md) e execute 	este\Teste-A.cmd e 	este\Teste-B.cmd.
+
 ## Relatar resultados
 
 Para cada teste, envie à equipe:
@@ -39,3 +41,4 @@ Os logs ficam em `%LOCALAPPDATA%\magnosmax\logs`. Envie apenas os logs, nunca os
 ## Observações
 
 O cache de shaders é criado automaticamente na pasta `cache` ao lado de `teste`. Ele pode ser apagado para repetir um teste limpo. O pacote é experimental; resultados podem variar entre GPUs e drivers.
+
